@@ -129,31 +129,36 @@ namespace c__basics_3
 
             #endregion
 
-            double bookPrice;
+            //    double bookPrice;
 
-            bool found = TryGetPrice("Clean Code", out bookPrice);
+            //    bool found = TryGetPrice("Clean Code", out bookPrice);
 
-            if (found)
-            {
-                Console.WriteLine(bookPrice);
-            }
+            //    if (found)
+            //    {
+            //        Console.WriteLine(bookPrice);
+            //    }
 
+            //}
+            //#region question 9
+            //// question 9
+            //static bool TryGetPrice(string title, out double price)
+            //{
+            //    if (title == "Clean Code")
+            //    {
+            //        price = 25.5;
+            //        return true;
+            //    }
+            //    else
+            //    {
+            //        price = 0;
+            //        return false;
+            //    }
+            //#endregion
+            PrintBookInfo("Clean Code");
         }
-        #region question 9
-        // question 9
-        static bool TryGetPrice(string title, out double price)
+        static void PrintBookInfo(string title, int pages = 300)
         {
-            if (title == "Clean Code")
-            {
-                price = 25.5;
-                return true;
-            }
-            else
-            {
-                price = 0;
-                return false;
-            }
-        #endregion
+            Console.WriteLine("Title: " + title + ", Pages: " + pages);
         }
     }
 }
