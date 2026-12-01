@@ -96,20 +96,37 @@ namespace c__basics_3
             #region   Question 7
             //Question 7
 
-            int pages = 400;
+            //int pages = 400;
 
-            AddBonusPagesByRef(ref pages);
+            //    AddBonusPagesByRef(ref pages);
 
-            Console.WriteLine(pages);
+            //    Console.WriteLine(pages);
 
 
-        }
+            //}
 
-        static void AddBonusPagesByRef(ref int pages)
-        {
-            pages = pages + 50;
-        }
+            //static void AddBonusPagesByRef(ref int pages)
+            //{
+            //    pages = pages + 50;
+            //}
 
             #endregion
+
+            #region  question 8
+
+            ReplaceArray(ref discountPrices);
+
+            Console.WriteLine(discountPrices.Length);
+
+
+
+        }
+
+        static void ReplaceArray(ref double[] prices)
+        {
+            prices = new double[] { 10.0, 12.5, 15.0 };
+        }
+
+        #endregion
     }
 }
