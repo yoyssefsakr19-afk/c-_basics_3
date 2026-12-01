@@ -113,20 +113,48 @@ namespace c__basics_3
             #endregion
 
             #region  question 8
+            // question 8
+            //    ReplaceArray(ref discountPrices);
 
-            ReplaceArray(ref discountPrices);
-
-            Console.WriteLine(discountPrices.Length);
+            //    Console.WriteLine(discountPrices.Length);
 
 
+
+            //}
+
+            //static void ReplaceArray(ref double[] prices)
+            //{
+            //    prices = new double[] { 10.0, 12.5, 15.0 };
+            //}
+
+            #endregion
+
+            double bookPrice;
+
+            bool found = TryGetPrice("Clean Code", out bookPrice);
+
+            if (found)
+            {
+                Console.WriteLine(bookPrice);
+            }
 
         }
-
-        static void ReplaceArray(ref double[] prices)
+        #region question 9
+        // question 9
+        static bool TryGetPrice(string title, out double price)
         {
-            prices = new double[] { 10.0, 12.5, 15.0 };
-        }
-
+            if (title == "Clean Code")
+            {
+                price = 25.5;
+                return true;
+            }
+            else
+            {
+                price = 0;
+                return false;
+            }
         #endregion
+        }
     }
 }
+
