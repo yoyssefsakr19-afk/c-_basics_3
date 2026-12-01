@@ -78,20 +78,38 @@ namespace c__basics_3
 
             #region Question 6
             //Question 6
-            double[] discountPrices = { 25.5, 40.0 };
+            //    double[] discountPrices = { 25.5, 40.0 };
 
-            ApplyDiscount(discountPrices);
+            //    ApplyDiscount(discountPrices);
 
-            Console.WriteLine(discountPrices[0]);
-           
+            //    Console.WriteLine(discountPrices[0]);
+
+
+
+            //}
+            //static void ApplyDiscount(double[] prices)
+            //{
+            //    prices[0] = prices[0] - 5;
+            //}
+            #endregion
+
+            #region   Question 7
+            //Question 7
+
+            int pages = 400;
+
+            AddBonusPagesByRef(ref pages);
+
+            Console.WriteLine(pages);
 
 
         }
-        static void ApplyDiscount(double[] prices)
+
+        static void AddBonusPagesByRef(ref int pages)
         {
-            prices[0] = prices[0] - 5;
+            pages = pages + 50;
         }
-        #endregion
 
+            #endregion
     }
 }
