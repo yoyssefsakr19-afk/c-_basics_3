@@ -34,17 +34,31 @@ namespace c__basics_3
 
             #region Question 3
             //Question3
-          
-            
-              
-            static void PrintWelcomeMessage()
-            {
-                Console.WriteLine("Welcome to the Library!");
 
-            }
+
+
+            //static void PrintWelcomeMessage()
+            //{
+            //    Console.WriteLine("Welcome to the Library!");
+
+            //}
             #endregion
 
+            #region Question 4
+            //Question 4
+
+            PrintBookTitle("Clean Code");
+        
+
+
         }
+
+        static void PrintBookTitle(string title)
+        {
+            Console.WriteLine("Book title: " + title);
+           
+        }
+        #endregion
 
     }
 }
