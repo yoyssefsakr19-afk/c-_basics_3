@@ -160,11 +160,21 @@ namespace c__basics_3
             //{
             //    Console.WriteLine("Title: " + title + ", Pages: " + pages);
             //}
-            PrintBookInfo(pages: 500, title: "Clean Code");
+            //    PrintBookInfo(pages: 500, title: "Clean Code");
+            //}
+            //static void PrintBookInfo(string title, int pages = 300)
+            //{
+            //    Console.WriteLine("Title: " + title + ", Pages: " + pages);
+            //}
+            PrintAllTitles("Clean Code", "C# Basics", "OOP Guide");
         }
-        static void PrintBookInfo(string title, int pages = 300)
+
+        static void PrintAllTitles(params string[] titles)
         {
-            Console.WriteLine("Title: " + title + ", Pages: " + pages);
+            for (int i = 0; i < titles.Length; i++)
+            {
+                Console.WriteLine(titles[i]);
+            }
         }
     }
 }
