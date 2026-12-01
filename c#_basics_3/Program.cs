@@ -154,7 +154,13 @@ namespace c__basics_3
             //        return false;
             //    }
             //#endregion
-            PrintBookInfo("Clean Code");
+            //    PrintBookInfo("Clean Code");
+            //}
+            //static void PrintBookInfo(string title, int pages = 300)
+            //{
+            //    Console.WriteLine("Title: " + title + ", Pages: " + pages);
+            //}
+            PrintBookInfo(pages: 500, title: "Clean Code");
         }
         static void PrintBookInfo(string title, int pages = 300)
         {
