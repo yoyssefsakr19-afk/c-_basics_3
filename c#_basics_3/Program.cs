@@ -47,16 +47,32 @@ namespace c__basics_3
             #region Question 4
             //Question 4
 
-            PrintBookTitle("Clean Code");
-        
+            //    PrintBookTitle("Clean Code");
 
+
+
+            //}
+
+            //static void PrintBookTitle(string title)
+            //{
+            //    Console.WriteLine("Book title: " + title);
+
+
+            #endregion
+
+            #region  Question 5
+            //Question 5
+            int pages = 400;
+
+            AddBonusPages(pages);
+
+            Console.WriteLine(pages);
 
         }
-
-        static void PrintBookTitle(string title)
+        static void AddBonusPages(int pages)
         {
-            Console.WriteLine("Book title: " + title);
-           
+            pages = pages + 50;
+
         }
         #endregion
 
