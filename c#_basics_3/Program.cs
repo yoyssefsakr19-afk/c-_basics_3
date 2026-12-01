@@ -8,6 +8,8 @@ namespace c__basics_3
 {
     internal class Program
     {
+
+
         static void Main(string[] args)
         {
             #region // Question 1
@@ -18,18 +20,31 @@ namespace c__basics_3
             //Console.WriteLine(prices[1]);
             #endregion
 
-            #region Question 2 
-            //Question2
-            int[,] shelfCopies =
-{
-    { 3, 5 },
-    { 1, 4 }
-};
+            #region // Question 2 
+            //            //Question2
+            //            int[,] shelfCopies =
+            //{
+            //    { 3, 5 },
+            //    { 1, 4 }
+            //};
 
-            Console.WriteLine(shelfCopies[1, 0]);
+            //            Console.WriteLine(shelfCopies[1, 0]);
 
             #endregion
 
+            #region Question 3
+            //Question3
+          
+            
+              
+            static void PrintWelcomeMessage()
+            {
+                Console.WriteLine("Welcome to the Library!");
+
+            }
+            #endregion
+
         }
+
     }
 }
